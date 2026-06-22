@@ -1,5 +1,4 @@
-# mykulgu.github.io
-Privacy Policy for Google Calendar Continuous Week Scrolling
+# Privacy Policy for Google Calendar Continuous Week Scrolling
 
 Continuous Week Scrolling is a Chrome extension that changes scrolling behavior in Google Calendar’s custom 4-week view.
 
